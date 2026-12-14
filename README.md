@@ -1,4 +1,4 @@
-[_english version below_](https://github.com/pemarsnv/be-rzo/edit/main/README.md#be-rzo--english-version-)
+[_english version below_](https://github.com/pemarsnv/be-rzo#be-rzo--english-version-)
 # be-rzo - version française 🇫🇷
 
 Ce projet a été fait dans le cadre du Bureau d'Etudes de Réseau des 3MIC-IR de l'INSA Toulouse.
